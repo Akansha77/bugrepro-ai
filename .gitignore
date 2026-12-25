@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+workspace/
+.env
+.bugrepro-services.json
+.bugrepro-logs/
+
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
